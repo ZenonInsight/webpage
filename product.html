@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management | Your Company Name</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">YourLogo</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="market-research.html">Market Research</a></li>
+                    <li><a href="software-solutions.html">Software Solutions</a></li>
+                    <li><a href="#">Accelerator Program</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======================= User Sub-Navigation Bar ======================= -->
+    <nav class="user-sub-nav">
+        <!-- (Sub-nav content remains the same) -->
+        <div class="container">
+            <ul>
+                <li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                        </svg><span>Refresh</span></a></li>
+                <li><a href="gap.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3v18h18"></path>
+                            <path d="M18.7 8a6 6 0 0 0-8.1-4.3L3 14.2V17h2.8l9.9-9.9a6 6 0 0 0 .1-2.8Z"></path>
+                        </svg><span>Gap</span></a></li>
+                <li><a href="product.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line>
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                            </path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg><span>Product</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ======================= Main Content ======================= -->
+    <main>
+        <!-- Filter Controls Section with Centered Vendor -->
+        <section class="filter-controls-section">
+            <div class="container">
+                <div class="product-filter-bar">
+                    <!-- Category Dropdown (Left) -->
+                    <div class="filter-group">
+                        <label for="prod-category-select">Category</label>
+                        <select id="prod-category-select" onchange="filterProducts()">
+                            <option value="all">All Categories</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="apparel">Apparel</option>
+                        </select>
+                    </div>
+                    <!-- Vendor Dropdown (Center) -->
+                    <div class="filter-group filter-group-center">
+                        <label for="prod-vendor-select">Vendor</label>
+                        <select id="prod-vendor-select" onchange="filterProducts()">
+                            <option value="all">All Vendors</option>
+                            <option value="global-tech">Global Tech Inc.</option>
+                            <option value="quantum-supplies">Quantum Supplies</option>
+                        </select>
+                    </div>
+                    <!-- Search Box (Right) -->
+                    <div class="filter-group search-group">
+                        <input type="text" id="prod-search-input" placeholder="Search my products..."
+                            onkeyup="filterProducts()">
+                        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Status Tiles Section -->
+        <section class="tiles-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card tile-new"><span class="stat-title">New</span><span
+                            class="stat-value">28</span></div>
+                    <div class="stat-card tile-removed"><span class="stat-title">Removed</span><span
+                            class="stat-value">5</span></div>
+                    <div class="stat-card tile-updated"><span class="stat-title">Updated</span><span
+                            class="stat-value">152</span></div>
+                    <div class="stat-card tile-unchanged"><span class="stat-title">Unchanged</span><span
+                            class="stat-value">8,565</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Grid Section -->
+        <section class="product-grid-section">
+            <div class="container">
+                <div id="product-grid-container" class="product-grid">
+                    <!-- Product cards will be dynamically added here by JS in a real app -->
+                    <!-- Example Product Card with Checkbox -->
+                    <div class="product-card selectable" data-product-id="prod-001">
+                        <div class="product-card-selection">
+                            <input type="checkbox" class="product-checkbox" onclick="toggleCardSelection(this)">
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Luxury Wristwatch</h3>
+                            <div class="product-price">$499.99</div>
+                        </div>
+                    </div>
+                    <!-- Add more cards as placeholders -->
+                    <div class="product-card selectable" data-product-id="prod-002">
+                        <div class="product-card-selection"><input type="checkbox" class="product-checkbox"
+                                onclick="toggleCardSelection(this)"></div><img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Running Shoes</h3>
+                            <div class="product-price">$120.00</div>
+                        </div>
+                    </div>
+                    <div class="product-card selectable" data-product-id="prod-003">
+                        <div class="product-card-selection"><input type="checkbox" class="product-checkbox"
+                                onclick="toggleCardSelection(this)"></div><img
+                            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Wireless Headphones</h3>
+                            <div class="product-price">$199.50</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Action Bar -->
+        <div class="bottom-action-bar">
+            <div class="container">
+                <div class="checkbox-group">
+                    <input type="checkbox" id="select-all-products" onchange="toggleSelectAll(this)">
+                    <label for="select-all-products">Select / Deselect All</label>
+                </div>
+                <button class="btn btn-primary" onclick="updateSelectedProducts()">Update Selected</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- ======================= Main Footer  ======================= -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Your Company Name</h4>
+                    <p>Actionable Insights. Accelerated Performance.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="market-research.html">Market Research</a></li>
+                        <li><a href="software-solutions.html">Software Solutions</a></li>
+                        <li><a href="#">Accelerator Program</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Us</h4>
+                    <p>Email: contact@yourcompany.com</p>
+                    <p>Phone: (123) 456-7890</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <p><a href="#">LinkedIn</a> | <a href="#">Twitter</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Your Company Name. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================= JAVASCRIPT SECTION ======================= -->
+    <script>
+        /**
+         * Collects filter values and logs them. Placeholder for a backend call.
+         */
+        function filterProducts() {
+            const vendor = document.getElementById('prod-vendor-select').value;
+            const category = document.getElementById('prod-category-select').value;
+            const searchTerm = document.getElementById('prod-search-input').value;
+
+            const filters = { vendor, category, searchTerm };
+            console.log('FILTERING PRODUCTS WITH:', filters);
+            // BACKEND TO-DO: Use these filters to fetch and display matching products.
+        }
+
+        /**
+         * Toggles the 'selected' class on a product card when its checkbox is clicked.
+         */
+        function toggleCardSelection(checkbox) {
+            const card = checkbox.closest('.product-card');
+            if (checkbox.checked) {
+                card.classList.add('selected');
+            } else {
+                card.classList.remove('selected');
+            }
+        }
+
+        /**
+         * Selects or deselects all product checkboxes at once.
+         */
+        function toggleSelectAll(masterCheckbox) {
+            const allCheckboxes = document.querySelectorAll('.product-checkbox');
+            allCheckboxes.forEach(checkbox => {
+                checkbox.checked = masterCheckbox.checked;
+                toggleCardSelection(checkbox); // Update visual style for each card
+            });
+            console.log(`ACTION: All products ${masterCheckbox.checked ? 'selected' : 'deselected'}`);
+        }
+
+        /**
+         * Collects the IDs of all selected products and logs them. Placeholder for a backend update call.
+         */
+        function updateSelectedProducts() {
+            const selectedProductIds = [];
+            const checkedBoxes = document.querySelectorAll('.product-checkbox:checked');
+
+            checkedBoxes.forEach(checkbox => {
+                const card = checkbox.closest('.product-card');
+                selectedProductIds.push(card.dataset.productId);
+            });
+
+            if (selectedProductIds.length === 0) {
+                alert('Please select at least one product to update.');
+                return;
+            }
+
+            console.log('UPDATING SELECTED PRODUCTS:', selectedProductIds);
+            alert(`Simulating update for ${selectedProductIds.length} products. Check the console for the list of IDs.`);
+            // BACKEND TO-DO: Send the 'selectedProductIds' array to an API endpoint to perform the update.
+        }
+    </script>
+
+</body>
+
+</html>

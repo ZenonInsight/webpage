@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,9 +8,10 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <!-- ======================= Corrected Header Section ======================= -->
+    <!-- ======================= Main Header (Consistent on all pages) ======================= -->
     <header class="main-header">
         <div class="container">
             <a href="index.html" class="logo">YourLogo</a>
@@ -18,62 +20,99 @@
                     <li><a href="market-research.html">Market Research</a></li>
                     <li><a href="software-solutions.html">Software Solutions</a></li>
                     <li><a href="#">Accelerator Program</a></li>
-                    <!-- We will update this link in the final step -->
-                    <li><a href="#">About Us</a></li> 
+                    <li><a href="about.html">About Us</a></li>
                     <li><a href="contact.html" class="nav-cta">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <!-- Main Content -->
-    <main>
-        <section class="page-header">
-            <div class="container">
-                <h1>Our Software Solutions</h1>
-                <p>We build custom accelerators to enhance your value chain and drive efficiency.</p>
-            </div>
-        </section>
+    <!-- ======================= New Sub-Navigation Section ======================= -->
+    <nav class="sub-nav">
+        <div class="container">
+            <ul>
+                <!-- 1. Ecommerce Solution with Mega Menu Dropdown -->
+                <li class="has-megamenu">
+                    <a href="#">Ecommerce Solution Suite</a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-content">
+                            <!-- Sourcing Column -->
+                            <div class="mega-menu-column">
+                                <h4>Sourcing</h4>
+                                <ul>
+                                    <li><a href="reseller.html">Reseller</a></li>
+                                    <li><a href="#">Manufacturer</a></li>
+                                    <li><a href="#">Crowd Source</a></li>
+                                </ul>
+                            </div>
+                            <!-- Reach Column -->
+                            <div class="mega-menu-column">
+                                <h4>Reach</h4>
+                                <ul>
+                                    <li><a href="#">Shopify</a></li>
+                                    <li><a href="#">Amazon</a></li>
+                                    <li><a href="#">Flipkart</a></li>
+                                    <li><a href="#">Whatsapp</a></li>
+                                    <li><a href="#">Telegram</a></li>
+                                </ul>
+                            </div>
+                            <!-- Order Column -->
+                            <div class="mega-menu-column">
+                                <h4>Order</h4>
+                                <ul>
+                                    <li><a href="#">Email</a></li>
+                                    <li><a href="#">SMS</a></li>
+                                    <li><a href="#">Queue</a></li>
+                                    <li><a href="#">Whatsapp</a></li>
+                                </ul>
+                            </div>
+                            <!-- Account Column (No links yet) -->
+                            <div class="mega-menu-column">
+                                <h4>Account</h4>
+                                <ul>
+                                    <li><span class="no-link">Coming Soon</span></li>
+                                </ul>
+                            </div>
+                            <!-- Integration Column -->
+                            <div class="mega-menu-column">
+                                <h4>Integration</h4>
+                                <ul>
+                                    <li><a href="#">SMS</a></li>
+                                    <li><a href="#">Email</a></li>
+                                    <li><a href="#">Whatsapp</a></li>
+                                    <li><a href="#">Telegram</a></li>
+                                    <li><a href="#">A/C S/W</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
 
-        <section class="item-grid-section">
+                <!-- 2. Other Solutions (without dropdowns for now) -->
+                <li><a href="#">Warehouse</a></li>
+                <li><a href="#">ERP</a></li>
+                <li><a href="#">Accounting Suite</a></li>
+                <li><a href="#">Custom Solution</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- ======================= Page Content Section ======================= -->
+    <main>
+        <section class="page-content-area">
             <div class="container">
-                <div class="item-grid">
-                    <div class="item-card">
-                        <h3>Gen AI Customer Support Bot</h3>
-                        <p>A customizable accelerator to automate customer inquiries with intelligent, human-like responses.</p>
-                        <a href="contact.html" class="btn btn-primary">Request a Demo</a>
-                    </div>
-                    <div class="item-card">
-                        <h3>Automated Financial Reporting Tool</h3>
-                        <p>Save hundreds of hours by automating the generation of complex financial statements and reports.</p>
-                        <a href="contact.html" class="btn btn-primary">Request a Demo</a>
-                    </div>
-                    <div class="item-card">
-                        <h3>Predictive Analytics Dashboard</h3>
-                        <p>Leverage your data to forecast market trends and make proactive business decisions.</p>
-                        <a href="contact.html" class="btn btn-primary">Request a Demo</a>
-                    </div>
-                    <div class="item-card">
-                        <h3>Intelligent Document Processing (IDP)</h3>
-                        <p>Extract and digitize data from invoices, contracts, and forms, eliminating manual data entry.</p>
-                        <a href="contact.html" class="btn btn-primary">Request a Demo</a>
-                    </div>
-                    <div class="item-card">
-                        <h3>Supply Chain Optimization Engine</h3>
-                        <p>An AI-powered tool to analyze and identify efficiencies in your logistics and inventory management.</p>
-                        <a href="contact.html" class="btn btn-primary">Request a Demo</a>
-                    </div>
-                    <div class="item-card">
-                        <h3>Automated Employee Onboarding</h3>
-                        <p>A workflow accelerator to streamline the entire process of onboarding new hires, from IT to HR.</p>
-                        <a href="contact.html" class="btn btn-primary">Request a Demo</a>
-                    </div>
-                </div>
+                <h1>Comprehensive Software Accelerators</h1>
+                <p>Select a solution category from the menu above to explore our capabilities. Our platforms are
+                    designed to integrate seamlessly into your existing operations, driving efficiency and growth.</p>
+                <!-- You can add default content or featured solutions here -->
+                <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=800&q=80"
+                    alt="Business software solutions" class="content-image">
+
             </div>
         </section>
     </main>
 
-    <!-- ======================= Full Footer Section ======================= -->
     <footer class="main-footer">
         <div class="container">
             <div class="footer-grid">
@@ -86,17 +125,19 @@
                     <ul>
                         <li><a href="market-research.html">Market Research</a></li>
                         <li><a href="software-solutions.html">Software Solutions</a></li>
-                        <li><a href="#">Accelerator Program</a></li>
-                        <li><a href="#">Careers</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-column">
                     <h4>Contact Us</h4>
                     <p>Email: contact@yourcompany.com</p>
                     <p>Phone: (123) 456-7890</p>
+                    <p>Kingfisher Towers, Bengaluru</p>
                 </div>
                 <div class="footer-column">
                     <h4>Follow Us</h4>
+                    <!-- Replace # with your actual social media links -->
                     <p><a href="#">LinkedIn</a> | <a href="#">Twitter</a></p>
                 </div>
             </div>
@@ -107,4 +148,5 @@
     </footer>
 
 </body>
+
 </html>

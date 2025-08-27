@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gap Analysis | Your Company Name</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ======================= Main Header (Consistent on all pages) ======================= -->
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">YourLogo</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="market-research.html">Market Research</a></li>
+                    <li><a href="software-solutions.html">Software Solutions</a></li>
+                    <li><a href="#">Accelerator Program</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======================= User Sub-Navigation Bar ======================= -->
+    <nav class="user-sub-nav">
+        <!-- (Sub-nav content remains the same) -->
+        <div class="container">
+            <ul>
+                <li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                        </svg><span>Refresh</span></a></li>
+                <li><a href="gap.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3v18h18"></path>
+                            <path d="M18.7 8a6 6 0 0 0-8.1-4.3L3 14.2V17h2.8l9.9-9.9a6 6 0 0 0 .1-2.8Z"></path>
+                        </svg><span>Gap</span></a></li>
+                <li><a href="product.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line>
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                            </path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg><span>Product</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ======================= Main Content ======================= -->
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Gap Analysis</h1>
+                <p>Filter and identify products that are missing from your site.</p>
+            </div>
+        </section>
+
+        <!-- Filter Controls Section - UPDATED ORDER -->
+        <section class="filter-controls-section">
+            <div class="container">
+                <div class="filter-bar">
+                    <!-- Vendor Dropdown -->
+                    <div class="filter-group">
+                        <label for="gap-vendor-select">Vendor</label>
+                        <select id="gap-vendor-select">
+                            <option value="all">All Vendors</option>
+                            <option value="global-tech">Global Tech Inc.</option>
+                            <option value="quantum-supplies">Quantum Supplies</option>
+                        </select>
+                    </div>
+                    <!-- Category Dropdown -->
+                    <div class="filter-group">
+                        <label for="gap-category-select">Category</label>
+                        <select id="gap-category-select">
+                            <option value="all">All Categories</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="apparel">Apparel</option>
+                        </select>
+                    </div>
+                    <!-- Search Box -->
+                    <div class="filter-group search-group">
+                        <input type="text" id="gap-search-input" placeholder="Search products...">
+                        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </div>
+                    <!-- Show Button -->
+                    <button class="btn btn-primary" onclick="showGapAnalysis()">Show</button>
+                    <!-- Select All Checkbox (NEW POSITION) -->
+                    <div class="filter-group checkbox-group">
+                        <input type="checkbox" id="gap-select-all">
+                        <label for="gap-select-all">Select All</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Grid Section -->
+        <section class="product-grid-section">
+            <div class="container">
+                <div class="product-grid">
+                    <!-- Example Product Card 1 (In Sync) -->
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Luxury Wristwatch</h3>
+                            <div class="product-meta">
+                                <span>Vendor: Global Tech Inc.</span>
+                                <span>Category: Electronics</span>
+                            </div>
+                            <div class="product-price">$499.99</div>
+                            <div class="product-status status-synced">In Sync</div>
+                        </div>
+                    </div>
+                    <!-- Example Product Card 2 (Gap Found) -->
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Running Shoes</h3>
+                            <div class="product-meta">
+                                <span>Vendor: Quantum Supplies</span>
+                                <span>Category: Apparel</span>
+                            </div>
+                            <div class="product-price">$120.00</div>
+                            <div class="product-status status-gap">Gap Found</div>
+                        </div>
+                    </div>
+                    <!-- Add 10 more placeholder cards -->
+                    <div class="product-card"><img
+                            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Wireless Headphones</h3>
+                            <div class="product-meta"><span>Vendor: Global Tech Inc.</span><span>Category:
+                                    Electronics</span></div>
+                            <div class="product-price">$199.50</div>
+                            <div class="product-status status-synced">In Sync</div>
+                        </div>
+                    </div>
+                    <div class="product-card"><img
+                            src="https://cdn.thecoolist.com/wp-content/uploads/2016/04/Canon-AE-1-vintage-camera-960x640.jpg"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Vintage Camera</h3>
+                            <div class="product-meta"><span>Vendor: Apex Innovations</span><span>Category:
+                                    Electronics</span></div>
+                            <div class="product-price">$750.00</div>
+                            <div class="product-status status-gap">Gap Found</div>
+                        </div>
+                    </div>
+                    <div class="product-card"><img
+                            src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Designer Sunglasses</h3>
+                            <div class="product-meta"><span>Vendor: Pinnacle Goods</span><span>Category: Apparel</span>
+                            </div>
+                            <div class="product-price">$250.00</div>
+                            <div class="product-status status-synced">In Sync</div>
+                        </div>
+                    </div>
+                    <div class="product-card"><img
+                            src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Leather Boots</h3>
+                            <div class="product-meta"><span>Vendor: Quantum Supplies</span><span>Category:
+                                    Apparel</span></div>
+                            <div class="product-price">$180.00</div>
+                            <div class="product-status status-gap">Gap Found</div>
+                        </div>
+                    </div>
+                    <div class="product-card"><img
+                            src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Gaming Mouse</h3>
+                            <div class="product-meta"><span>Vendor: Global Tech Inc.</span><span>Category:
+                                    Electronics</span></div>
+                            <div class="product-price">$89.99</div>
+                            <div class="product-status status-synced">In Sync</div>
+                        </div>
+                    </div>
+                    <div class="product-card"><img
+                            src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Classic Sneakers</h3>
+                            <div class="product-meta"><span>Vendor: Quantum Supplies</span><span>Category:
+                                    Apparel</span></div>
+                            <div class="product-price">$95.00</div>
+                            <div class="product-status status-synced">In Sync</div>
+                        </div>
+                    </div>
+                    <div class="product-card"><img
+                            src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Laptop Pro</h3>
+                            <div class="product-meta"><span>Vendor: Apex Innovations</span><span>Category:
+                                    Electronics</span></div>
+                            <div class="product-price">$1299.00</div>
+                            <div class="product-status status-gap">Gap Found</div>
+                        </div>
+                    </div>
+                    <div class="product-card"><img
+                            src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Canvas High-Tops</h3>
+                            <div class="product-meta"><span>Vendor: Pinnacle Goods</span><span>Category: Apparel</span>
+                            </div>
+                            <div class="product-price">$75.00</div>
+                            <div class="product-status status-synced">In Sync</div>
+                        </div>
+                    </div>
+                    <div class="product-card"><img
+                            src="https://images.tcdn.com.br/img/img_prod/770280/relogio_smartwatch_x_watch_preto_unissex_xswuqpi001_3233_1_255813a6b346f1cefd05a66051b79fe5.jpg"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Smartwatch Series X</h3>
+                            <div class="product-meta"><span>Vendor: Global Tech Inc.</span><span>Category:
+                                    Electronics</span></div>
+                            <div class="product-price">$399.00</div>
+                            <div class="product-status status-gap">Gap Found</div>
+                        </div>
+                    </div>
+                    <div class="product-card"><img
+                            src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300&q=80"
+                            alt="Product Image">
+                        <div class="product-info">
+                            <h3>Smartphone 12</h3>
+                            <div class="product-meta"><span>Vendor: Apex Innovations</span><span>Category:
+                                    Electronics</span></div>
+                            <div class="product-price">$999.00</div>
+                            <div class="product-status status-synced">In Sync</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================= Main Footer ======================= -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Your Company Name</h4>
+                    <p>Actionable Insights. Accelerated Performance.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="market-research.html">Market Research</a></li>
+                        <li><a href="software-solutions.html">Software Solutions</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Us</h4>
+                    <p>Email: contact@yourcompany.com</p>
+                    <p>Phone: (123) 456-7890</p>
+                    <p>Kingfisher Towers, Bengaluru</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <!-- Replace # with your actual social media links -->
+                    <p><a href="#">LinkedIn</a> | <a href="#">Twitter</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Your Company Name. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================= JAVASCRIPT SECTION ======================= -->
+    <script>
+        /**
+         * Collects all filter values and simulates a request for gap analysis data.
+         * This is a placeholder for backend integration.
+         */
+        function showGapAnalysis() {
+            const vendor = document.getElementById('gap-vendor-select').value;
+            const category = document.getElementById('gap-category-select').value;
+            const selectAll = document.getElementById('gap-select-all').checked;
+            const searchTerm = document.getElementById('gap-search-input').value;
+
+            // Create a structured object with the filter data
+            const filters = {
+                vendor: vendor,
+                category: category,
+                selectAll: selectAll,
+                searchTerm: searchTerm
+            };
+
+            console.log('PERFORMING GAP ANALYSIS WITH FILTERS:', filters);
+            alert(`Simulating search with your selected filters. Check the developer console (F12) for the data object that would be sent to the backend.`);
+
+            //
+            // == BACKEND DEVELOPER TO-DO ==
+            // 1. Use the 'filters' object to make an API call (e.g., with fetch()).
+            // 2. The endpoint could be: GET /api/gap-analysis?vendor=...&category=... etc.
+            // 3. The server should return a list of products matching the filters.
+            // 4. Use the returned data to dynamically generate the product cards on the page,
+            //    replacing the placeholder cards.
+            //
+        }
+    </script>
+
+</body>
+
+</html>

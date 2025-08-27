@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Portal | Your Company Name</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ======================= Main Header (Consistent on all pages) ======================= -->
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">YourLogo</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="market-research.html">Market Research</a></li>
+                    <li><a href="software-solutions.html">Software Solutions</a></li>
+                    <li><a href="#">Accelerator Program</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======================= User Sub-Navigation Bar ======================= -->
+    <nav class="user-sub-nav">
+        <!-- (Sub-nav content remains the same) -->
+        <div class="container">
+            <ul>
+                <li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                        </svg><span>Refresh</span></a></li>
+                <li><a href="gap.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3v18h18"></path>
+                            <path d="M18.7 8a6 6 0 0 0-8.1-4.3L3 14.2V17h2.8l9.9-9.9a6 6 0 0 0 .1-2.8Z"></path>
+                        </svg><span>Gap</span></a></li>
+                <li><a href="product.html">
+                        <!-- Product Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line>
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                            </path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                        <span>Product</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ======================= Main Content ======================= -->
+    <main>
+        <section class="page-content-area">
+            <div class="container">
+                <div class="user-actions-container">
+
+                    <!-- Vendor Selection Dropdown -->
+                    <div class="vendor-selector">
+                        <label for="vendor-select">Select a Vendor to Manage</label>
+                        <select name="vendor" id="vendor-select">
+                            <option value="" disabled selected>--- Choose a Vendor ---</option>
+                            <option value="global-tech">Global Tech Inc.</option>
+                            <option value="quantum-supplies">Quantum Supplies</option>
+                            <option value="apex-innovations">Apex Innovations</option>
+                            <option value="pinnacle-goods">Pinnacle Goods</option>
+                        </select>
+                    </div>
+
+                    <!-- Action Boxes -->
+                    <div class="action-boxes-grid">
+                        <div class="action-box" onclick="refreshVendorProducts()">
+                            <h3>Refresh Vendor Product</h3>
+                            <p>Sync the latest product catalog from the selected vendor.</p>
+                        </div>
+                        <div class="action-box" onclick="refreshMySite()">
+                            <h3>Refresh My Site</h3>
+                            <p>Update your own site with the newly synced product data.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================= Main Footer (Consistent on all pages) ======================= -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Your Company Name</h4>
+                    <p>Actionable Insights. Accelerated Performance.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="market-research.html">Market Research</a></li>
+                        <li><a href="software-solutions.html">Software Solutions</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Us</h4>
+                    <p>Email: contact@yourcompany.com</p>
+                    <p>Phone: (123) 456-7890</p>
+                    <p>Kingfisher Towers, Bengaluru</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <!-- Replace # with your actual social media links -->
+                    <p><a href="#">LinkedIn</a> | <a href="#">Twitter</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Your Company Name. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ======================= JAVASCRIPT SECTION ======================= -->
+    <script>
+        /**
+         * A utility function to get the selected vendor's value.
+         * Returns the vendor ID or null if none is selected.
+         */
+        function getSelectedVendor() {
+            const vendorSelect = document.getElementById('vendor-select');
+            if (vendorSelect.value) {
+                return vendorSelect.value;
+            } else {
+                alert('Please select a vendor from the dropdown list first.');
+                return null;
+            }
+        }
+
+        /**
+         * Simulates refreshing the product catalog from a selected vendor.
+         * This function is a placeholder for backend integration.
+         */
+        function refreshVendorProducts() {
+            const selectedVendorId = getSelectedVendor();
+
+            // Only proceed if a vendor was actually selected
+            if (selectedVendorId) {
+                console.log(`ACTION: refreshVendorProducts triggered for vendor: ${selectedVendorId}`);
+                alert(`Simulating product refresh for vendor: ${selectedVendorId}. Check the console for details.`);
+
+                //
+                // == BACKEND DEVELOPER TO-DO ==
+                // 1. Replace the console.log and alert above with a fetch() or axios call.
+                // 2. The API endpoint should probably be something like: POST /api/vendors/refresh-products
+                // 3. The request body should include the 'selectedVendorId'.
+                // 4. Implement logic to handle success (e.g., show a success message) or error (e.g., show an error message).
+                // Example:
+                //
+                // fetch('/api/vendors/refresh-products', {
+                //     method: 'POST',
+                //     headers: { 'Content-Type': 'application/json' },
+                //     body: JSON.stringify({ vendorId: selectedVendorId })
+                // })
+                // .then(response => response.json())
+                // .then(data => console.log('Success:', data))
+                // .catch(error => console.error('Error:', error));
+                //
+            }
+        }
+
+        /**
+         * Simulates updating the user's own site with the latest data.
+         * This function is a placeholder for backend integration.
+         */
+        function refreshMySite() {
+            const selectedVendorId = getSelectedVendor();
+
+            // Only proceed if a vendor was actually selected
+            if (selectedVendorId) {
+                console.log(`ACTION: refreshMySite triggered with data from vendor: ${selectedVendorId}`);
+                alert(`Simulating site refresh with data from: ${selectedVendorId}. Check the console for details.`);
+
+                //
+                // == BACKEND DEVELOPER TO-DO ==
+                // 1. This function would likely trigger a different API endpoint.
+                // 2. The endpoint could be something like: POST /api/my-site/publish-updates
+                // 3. It might also need the 'selectedVendorId' to know which data to publish.
+                // 4. Implement success and error handling.
+                //
+            }
+        }
+    </script>
+
+</body>
+
+</html>
